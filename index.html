@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="css/tools.css">
 <link rel="stylesheet" href="css/resorts.css">
 <link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/ocean.css">
 <script>(function(){var r=document.documentElement,h=location.hash;if(h&&!/^#(\/(home\/?)?|top|hero|main)?$/.test(h))r.classList.add('is-sub-boot');try{if(localStorage.getItem('molunaRail')==='min')r.classList.add('is-rail-min');}catch(e){}})();</script>
 <script type="module" src="js/app.js"></script>
 </head>
@@ -50,13 +51,17 @@
   
   <section id="hero" class="hm-hero" data-own="hero" aria-label="핑크투어 첫 화면">
     <div class="hm-slides" aria-roledescription="carousel" aria-label="몰디브 사진">
+      <div class="hm-island-time" hidden><svg aria-hidden="true" viewBox="0 0 44 26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"><path d="M12 15a10 10 0 0 1 20 0M22 2V.8M7 9 5 8M37 9l2-1M2 17q5-3 10 0t10 0 10 0 10 0M9 22q5-3 10 0t10 0 8 0"/></svg>몰디브 현지 시각 <time></time></div>
       <div class="hm-slides__track">
         <div class="hm-slide is-on" data-i="0" data-photo="pt-003" role="group" aria-roledescription="사진" aria-label="1 / 5">
           <div class="hm-slide__ph"><img class="hm-slide__img" src="img/aerial/pt-003_1600.webp" srcset="img/aerial/pt-003_800.webp 800w, img/aerial/pt-003_1600.webp 1600w, img/aerial/pt-003_2400.webp 2400w" sizes="(min-width: 993px) calc(100vw - 178px), 100vw" width="3840" height="2190" alt="하늘에서 본 몰디브 바 환초의 섬과 수상빌라" fetchpriority="high" decoding="async"></div>
           <div class="hm-slide__cap">
             <h1 class="hm-slide__title">몰디브의 모든 것</h1>
-            <p class="hm-slide__line">리조트 · 지도 · 날씨 · 가는 길까지, 물어보면 답해 드려요.</p>
-            <a class="hm-slide__go hm-link" href="#/about">몰디브 알아보기</a>
+            <p class="hm-slide__line">바다 위 빌라부터 거북이가 사는 산호초까지</p>
+            <div class="hm-journey">
+              <a class="hm-map-link" href="#/map/map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3zM8 3v15M16 6v15"/></svg>입체 지도 열기</a>
+              <a class="hm-slide__go hm-link" href="#/about">몰디브 알아보기</a>
+            </div>
           </div>
         </div>
       </div>
